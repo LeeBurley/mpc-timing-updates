@@ -1,0 +1,3 @@
+MPC Timing 5.5 · 1 Dec 2026 18:38 BETA
+
+Test BETA: checks that installing an update from inside MPC Timing works. Nothing else has changed.

@@ -9,12 +9,12 @@
   "date": "2026-12-01 18:11"
  },
  "beta": {
-  "build": 202612011811,
-  "label": "5.5 · 1 Dec 2026 18:11",
-  "url": "https://raw.githubusercontent.com/LeeBurley/mpc-timing-updates/main/versions/b202612011811/MPC.Timing.exe",
+  "build": 202612011838,
+  "label": "5.5 · 1 Dec 2026 18:38 BETA",
+  "url": "https://raw.githubusercontent.com/LeeBurley/mpc-timing-updates/main/versions/b202612011838-beta/MPC.Timing.exe",
   "size": 10446336,
-  "sha256": "df6c025ae5a731fc4343a5378c07471a1963a09a7dff50aa6d6c685eb3f4ad06",
-  "notes": "First version that updates itself: MPC Timing checks for new versions when it opens and every 3 hours, shows an Update available box in the top bar, and installs a new version when you click Install (Race setup › Updates: Release or BETA).\nSector windows: Pred lap and position columns, decimal places, the team car's column highlighted, blue circle while the info pop-up is up.\nChampionship: MPC Timing works the points out when the timing feed sends none (GT World Challenge Adelaide built in).\nVertical gap: cars that have stopped are left out.\nPit window pace updates at every timing line.",
-  "date": "2026-12-01 18:11"
+  "sha256": "061291695883a1a4f2de2000ad6a71ed8fee69b6a2c638ac68cfd2ae17c47e5b",
+  "notes": "Test BETA: checks that installing an update from inside MPC Timing works. Nothing else has changed.",
+  "date": "2026-12-01 18:38"
  }
 }
