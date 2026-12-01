@@ -1,0 +1,7 @@
+MPC Timing 5.5 · 1 Dec 2026 18:11
+
+First version that updates itself: MPC Timing checks for new versions when it opens and every 3 hours, shows an Update available box in the top bar, and installs a new version when you click Install (Race setup › Updates: Release or BETA).
+Sector windows: Pred lap and position columns, decimal places, the team car's column highlighted, blue circle while the info pop-up is up.
+Championship: MPC Timing works the points out when the timing feed sends none (GT World Challenge Adelaide built in).
+Vertical gap: cars that have stopped are left out.
+Pit window pace updates at every timing line.
