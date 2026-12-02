@@ -9,12 +9,12 @@
   "date": "2026-12-01 18:49"
  },
  "beta": {
-  "build": 202612011849,
-  "label": "5.5 · 1 Dec 2026 18:49",
-  "url": "https://raw.githubusercontent.com/LeeBurley/mpc-timing-updates/main/versions/b202612011849/MPC.Timing.exe",
-  "size": 10453504,
-  "sha256": "e55fde4cdbe6394fc9fff586d364f1b398de811d37bfe7234702ee2fdb5a5de5",
-  "notes": "Go back to the previous version: a button in Race setup › Updates puts back the version an update replaced (and can be undone).\nNew versions are seen straight away (the update list is read through GitHub's API).\nMPC Timing updates itself: it checks for new versions when it opens and every 3 hours, shows an Update available box in the top bar, and installs a new version when you click Install (Race setup › Updates: Release or BETA).\nSector windows: Pred lap and position columns, decimal places, the team car's column highlighted, blue circle while the info pop-up is up.\nChampionship: MPC Timing works the points out when the timing feed sends none.\nVertical gap: cars that have stopped are left out.\nPit window pace updates at every timing line.",
-  "date": "2026-12-01 18:49"
+  "build": 202612022027,
+  "label": "5.5 · 2 Dec 2026 20:27 BETA",
+  "url": "https://raw.githubusercontent.com/LeeBurley/mpc-timing-updates/main/versions/b202612022027-beta/MPC.Timing.exe",
+  "size": 10563584,
+  "sha256": "88f3476e1dbe1d4f3b6ff609355131edc125248fe053a109b9f3967e489df9ac",
+  "notes": "iRacing feed on this PC (timing, weather, live fuel for your own car on the Fuel calc tab); Source menu with the feed choices; end-of-session pop-up fixes; blue light in the sector windows works with the info pop-up off; 'Natsoft connects to this PC' removed.",
+  "date": "2026-12-02 20:27"
  }
 }

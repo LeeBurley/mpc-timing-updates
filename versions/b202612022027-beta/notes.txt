@@ -1,0 +1,3 @@
+MPC Timing 5.5 · 2 Dec 2026 20:27 BETA
+
+iRacing feed on this PC (timing, weather, live fuel for your own car on the Fuel calc tab); Source menu with the feed choices; end-of-session pop-up fixes; blue light in the sector windows works with the info pop-up off; 'Natsoft connects to this PC' removed.
